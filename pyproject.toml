@@ -2,10 +2,11 @@
 name = "flaskr"
 version = "1.0.0"
 description = "The basic blog app built in the Flask tutorial."
-readme = "README.rst"
+readme = "README-upstream.rst"
 license = {file = "LICENSE.txt"}
 maintainers = [{name = "Pallets", email = "contact@palletsprojects.com"}]
 classifiers = ["Private :: Do Not Upload"]
+requires-python = ">=3.10"
 dependencies = [
     "flask==3.1.3",
 ]

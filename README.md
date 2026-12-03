@@ -7,7 +7,10 @@ Repo này dùng cho **Project Ngày 1, AI Builder Camp 04/12/2026**. Hướng d�
 - **Flaskr** là app blog nhỏ trong bài hướng dẫn chính thức của **Flask**, một thư viện làm web bằng Python. Flask là repo mã nguồn mở rất phổ biến (khoảng 75 nghìn sao).
 - App có đủ các tầng của bài 02: trang web (thư mục `flaskr/templates/`), server xử lý (`flaskr/auth.py`, `flaskr/blog.py`) và database SQLite (`flaskr/schema.sql`, file dữ liệu `instance/flaskr.sqlite` sinh ra khi chạy).
 - **Nguồn:** chép từ thư mục `examples/tutorial` của repo `pallets/flask`, commit `49943b5a94413a530761350f04e896f76e8d620e` (30/10/2026). Giấy phép BSD-3-Clause, xem `LICENSE.txt`. Hướng dẫn gốc tiếng Anh: `README-upstream.rst`.
-- **Ban tổ chức đã đổi đúng một chỗ:** ghim `flask==3.1.3` trong `pyproject.toml`, để cả lớp cài cùng một phiên bản.
+- **Ban tổ chức chỉ đổi phần cài đặt, không đổi code app:**
+  - ghim `flask==3.1.3` và thêm file `uv.lock`, để cả lớp cài đúng cùng phiên bản;
+  - thêm `requires-python`;
+  - đổi tên README gốc thành `README-upstream.rst`.
 
 ## Ba lệnh chính
 
